@@ -1,3 +1,7 @@
+🐯 Featured AI / RAG Project — Bengal RAWR
+
+End-to-end academic syllabus intelligence system: multi-format ingestion (pdfplumber, python-docx, 200 DPI pytesseract OCR) → two-pass spaCy NER + scikit-learn Logistic Regression event extraction → 384-dim all-MiniLM-L6-v2 + pgvector semantic search → multi-course workload conflict detection & React/Vite dashboard.
+
 <div align="center">
   <img src="assets/banner.svg" alt="Bengal RAWR Banner" width="100%" />
 
