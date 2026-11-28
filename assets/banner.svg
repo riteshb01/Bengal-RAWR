@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="55%" stop-color="#151c2c"/>
+      <stop offset="100%" stop-color="#1e152a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+
+  <!-- Top accent bar -->
+  <rect x="64" y="54" width="76" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <!-- Eyebrow -->
+  <text x="64" y="88" fill="#f97316" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" letter-spacing="2.5">
+    ACADEMIC WORKLOAD &amp; CONFLICT INTELLIGENCE
+  </text>
+
+  <!-- Title -->
+  <text x="64" y="152" fill="#f8fafc" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" letter-spacing="-1">
+    Bengal RAWR
+  </text>
+
+  <!-- Subtitle -->
+  <text x="64" y="196" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400">
+    Syllabus Ingestion • Hybrid NLP + ML Extraction • pgvector RAG • Overload Forecasting
+  </text>
+
+  <!-- Tech pills -->
+  <g transform="translate(64, 226)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, monospace" font-size="12.5" font-weight="600">
+    <rect x="0" y="0" width="94" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <text x="47" y="19.5" fill="#38bdf8" text-anchor="middle">Django DRF</text>
+
+    <rect x="106" y="0" width="96" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <text x="154" y="19.5" fill="#a78bfa" text-anchor="middle">spaCy + ML</text>
+
+    <rect x="214" y="0" width="114" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <text x="271" y="19.5" fill="#34d399" text-anchor="middle">pgvector RAG</text>
+
+    <rect x="340" y="0" width="110" height="30" rx="15" fill="#1e293b" stroke="#334155"/>
+    <text x="395" y="19.5" fill="#fb923c" text-anchor="middle">React + Vite</text>
+  </g>
+
+  <!-- Right mini pressure & heatmap preview card -->
+  <g transform="translate(835, 42)">
+    <rect x="0" y="0" width="310" height="216" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <text x="22" y="34" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">
+      SEMESTER PRESSURE SCORE
+    </text>
+    <text x="22" y="82" fill="#f8fafc" font-family="Georgia, serif" font-size="44" font-weight="700">72</text>
+    <text x="76" y="82" fill="#64748b" font-family="-apple-system, sans-serif" font-size="18">/100</text>
+    <rect x="188" y="56" width="98" height="26" rx="13" fill="rgba(239,68,68,0.16)" stroke="#ef4444"/>
+    <text x="237" y="73" fill="#f87171" font-family="-apple-system, sans-serif" font-size="11" font-weight="700" text-anchor="middle">2 CONFLICTS</text>
+
+    <!-- Mini bar chart -->
+    <g transform="translate(22, 110)">
+      <rect x="0"   y="38" width="22" height="32" rx="4" fill="#334155"/>
+      <rect x="30"  y="26" width="22" height="44" rx="4" fill="#38bdf8"/>
+      <rect x="60"  y="44" width="22" height="26" rx="4" fill="#334155"/>
+      <rect x="90"  y="12" width="22" height="58" rx="4" fill="#f97316"/>
+      <rect x="120" y="0"  width="22" height="70" rx="4" fill="#ef4444"/>
+      <rect x="150" y="30" width="22" height="40" rx="4" fill="#38bdf8"/>
+      <rect x="180" y="42" width="22" height="28" rx="4" fill="#334155"/>
+      <rect x="210" y="16" width="22" height="54" rx="4" fill="#facc15"/>
+      <rect x="240" y="4"  width="22" height="66" rx="4" fill="#ef4444"/>
+    </g>
+    <text x="22" y="198" fill="#64748b" font-family="monospace" font-size="11">W04   W06   W08(CRITICAL)   W12   W16(FINALS)</text>
+  </g>
+</svg>
